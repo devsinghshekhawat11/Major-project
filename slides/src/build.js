@@ -112,7 +112,7 @@ const chartText = { catAxisLabelColor: HEX.cream, valAxisLabelColor: HEX.muted, 
     t(s, "ENDSEM PRESENTATION  ·  3 DECEMBER 2026", { x: M, y: 0.5, w: 8, h: 0.35, fontSize: 12, bold: true, color: COL.gold, charSpacing: 4 });
     t(s, "Why Passkey UX Varies Across Websites, and How FIDO Guidance Can Fix It", { x: M, y: 0.88, w: 11.2, h: 1.5, fontFace: HEAD, fontSize: 40, bold: true });
     t(s, "Reproducing, correcting and explaining \u201CPasskeys in the Wild\u201D across 111 websites", { x: M, y: 2.42, w: 11.2, h: 0.42, fontSize: 18, color: COL.muted });
-    const authors = [["Dev Singh Shekhawat", "2310110099"], ["Neeraj Yadav", "2310110199"], ["Arnav Goel", "2310110069"]];
+    const authors = [["Dev Singh Shekhawat", "2310110099"], ["Neeraj Yadav", "2310110199"], ["Arnav Goel", "2310110062"]];
     authors.forEach(([n, r], i) => {
       t(s, [{ text: n, options: { bold: true, fontSize: 15, color: COL.cream, breakLine: true } }, { text: "Roll No. " + r, options: { fontSize: 12, color: COL.muted } }], { x: M + i * 3.1, y: 2.98, w: 3.0, h: 0.6 });
     });
