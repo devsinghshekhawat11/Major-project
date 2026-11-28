@@ -3,3 +3,10 @@ __pycache__/
 .venv/
 *.pyc
 .DS_Store
+
+# reproduction pipeline: local environments and regenerated scratch output
+reproduction/.venv/
+reproduction/.venv_authors/
+reproduction/build/
+reproduction/paper/
+reproduction/.pytest_cache/
