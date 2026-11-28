@@ -8,9 +8,9 @@ The project reproduces, corrects and explains Ramat et al., *"Passkeys in the Wi
 
 | What | File |
 |---|---|
-| **Paper** (8 pages, PDF) | [`paper/paper_candidate.pdf`](paper/paper_candidate.pdf) |
-| Paper source (self-contained HTML, rendered to PDF with Chromium) | [`paper/source/paper_candidate.html`](paper/source/paper_candidate.html) |
-| **Endsem slide deck** (18 slides, with speaker notes and timings) | [`slides/slides_candidate.pptx`](slides/slides_candidate.pptx) |
+| **Paper** (8 pages, PDF) | [`paper/PAPER.pdf`](paper/PAPER.pdf) |
+| Paper source (self-contained HTML, rendered to PDF with Chromium) | [`paper/source/PAPER.html`](paper/source/PAPER.html) |
+| **Endsem slide deck** (18 slides, with speaker notes and timings) | [`slides/SLIDE DECK.pptx`](slides/SLIDE%20DECK.pptx) |
 | Deck generator (pptxgenjs) and its images | [`slides/src/`](slides/src/) |
 | New-dataset linkage experiment (report, scripts, outputs) | [`experiments/new-datasets/`](experiments/new-datasets/) |
 | Survey of extra datasets considered | [`datasets/EXTRA_DATASETS.md`](datasets/EXTRA_DATASETS.md) |
@@ -32,16 +32,16 @@ Full details: [`docs/FINDINGS.md`](docs/FINDINGS.md) and the paper.
 
 ```
 paper/
-  paper_candidate.pdf           final paper
-  source/paper_candidate.html   source the PDF is rendered from
+  PAPER.pdf                     final paper
+  source/PAPER.html             source the PDF is rendered from
 slides/
-  slides_candidate.pptx         endsem deck
+  SLIDE DECK.pptx               endsem slide deck
   src/build.js                  deck generator + images (dots.png, fig-000.png, fig-001.png, silk_b.png)
 experiments/new-datasets/
   REPORT.md                     linkage experiment write-up
   src/01_join.py … 04_extra.py  join, features, analysis, extra checks
   out/*.csv                     all generated tables
-datasets/EXTRA_DATASETS.md      candidate external datasets, links and licences
+datasets/EXTRA_DATASETS.md      external datasets considered, links and licences
 docs/
   FINDINGS.md                   full findings and verdict per hypothesis (H1–H6)
   BASELINE_METHODS.md           how the original analysis was re-run
@@ -59,8 +59,8 @@ tables/table_B5_sensitivity_matrix.csv
 ```js
 const { chromium } = require('playwright');
 const b = await chromium.launch(); const p = await b.newPage();
-await p.goto('file://' + require('path').resolve('paper/source/paper_candidate.html'), { waitUntil: 'networkidle' });
-await p.pdf({ path: 'paper/paper_candidate.pdf', preferCSSPageSize: true, printBackground: true });
+await p.goto('file://' + require('path').resolve('paper/source/PAPER.html'), { waitUntil: 'networkidle' });
+await p.pdf({ path: 'paper/PAPER.pdf', preferCSSPageSize: true, printBackground: true });
 await b.close();
 ```
 
@@ -69,7 +69,7 @@ await b.close();
 ```bash
 cd slides/src
 npm install pptxgenjs react react-dom react-icons sharp
-node build.js ../slides_candidate.pptx
+node build.js "../SLIDE DECK.pptx"
 ```
 
 `build.js` optionally loads a theme post-processor from `./apply_theme.js` (or `$APPLY_THEME_JS`); without it the deck is built with its inline styling.

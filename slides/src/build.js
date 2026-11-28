@@ -9,7 +9,7 @@ let applyTheme = async () => {};
 try { ({ applyTheme } = require(process.env.APPLY_THEME_JS || "./apply_theme.js")); } catch (e) {}
 
 const WORK = __dirname; // images (dots.png, fig-*.png, silk_b.png) sit next to this script
-const OUT = process.argv[2] || path.resolve(__dirname, "slides_candidate.pptx");
+const OUT = process.argv[2] || path.resolve(__dirname, "SLIDE DECK.pptx");
 
 const HEX = {
   ink: "0E1726", surface: "17233A", raised: "22314D", white: "FFFFFF", cream: "F4F1EA",
@@ -237,14 +237,14 @@ const chartText = { catAxisLabelColor: HEX.cream, valAxisLabelColor: HEX.muted, 
   // ================= 6. TIMELINE =================
   pres.addSection({ title: "Methodology" });
   {
-    const s = content("Methodology", "05  ·  PROJECT TIMELINE", "From one paper to a candidate paper in seven phases");
+    const s = content("Methodology", "05  ·  PROJECT TIMELINE", "From one paper to our final paper in seven phases");
     const ph = [["Literature & hypotheses", "Studied Ramat et al.; framed six audit hypotheses (H1–H6)"],
       ["Data acquisition", "12 Zenodo files, MD5-verified, kept read-only"],
       ["Reproduction", "Ran the authors' scripts; re-implemented the pipeline"],
       ["Corrected baseline", "Merged and recoded factors; froze V1 with 21 tests"],
       ["Validation", "Silhouette, bootstrap, permutation, 7 sensitivity runs"],
       ["Explanation", "Traced factors to guidance; recommendations; paper"],
-      ["Dataset linkage", "Joined State of Passkeys (87 sites); candidate paper"],
+      ["Dataset linkage", "Joined State of Passkeys (87 sites); final paper"],
       ["3 Dec", "Endsem presentation"]];
     const x0 = 1.15, x1 = 12.2, step = (x1 - x0) / 7, ly = 4.2;
     s.addShape(pres.shapes.LINE, { x: x0, y: ly, w: x1 - x0, h: 0, line: { color: HEX.raised, width: 3 }, objectName: "timeline axis" });
@@ -261,7 +261,7 @@ const chartText = { catAxisLabelColor: HEX.cream, valAxisLabelColor: HEX.muted, 
         { x: lx, y: ty, w: lw, h: 1.3, align: lx === cx - lw / 2 ? "center" : (lx === M ? "left" : "right"), valign: up ? "bottom" : "top" });
     });
     t(s, "Each phase leaves an audit trail: DECISIONS, DEVIATIONS and FINDINGS logs, a frozen baseline with checksums, and regression tests.", { x: M, y: 6.3, w: CW, h: 0.4, fontSize: 13, italic: true, color: COL.muted, align: "center" });
-    s.addNotes("[~40 s] Our work ran in seven phases. We started from the paper and six audit hypotheses, for example that two factors were duplicates. We downloaded and verified the data, reproduced the analysis two ways, built a corrected baseline protected by 21 regression tests, validated the clusters, explained the variation by tracing every factor to its guidance, and finally linked an independent protocol-level dataset, which produced this candidate paper. [Presenter: add your semester dates to each phase if the panel expects them.]");
+    s.addNotes("[~40 s] Our work ran in seven phases. We started from the paper and six audit hypotheses, for example that two factors were duplicates. We downloaded and verified the data, reproduced the analysis two ways, built a corrected baseline protected by 21 regression tests, validated the clusters, explained the variation by tracing every factor to its guidance, and finally linked an independent protocol-level dataset, which produced this final paper. [Presenter: add your semester dates to each phase if the panel expects them.]");
   }
 
   // ================= 7. METHODOLOGY FLOW =================
@@ -326,7 +326,7 @@ const chartText = { catAxisLabelColor: HEX.cream, valAxisLabelColor: HEX.muted, 
     });
     await iconCircle(s, "LuShieldCheck", 4.35, 6.1, 0.48, COL.teal, HEX.ink, "test icon");
     t(s, "21 regression tests guard the baseline", { x: 4.95, y: 6.1, w: 4.0, h: 0.48, fontSize: 13, bold: true, color: COL.teal, valign: "middle" });
-    const outs = [["LuChartBar", "Tables I–VII & figures"], ["LuFileText", "Audit logs: DECISIONS, DEVIATIONS, FINDINGS"], ["LuScanSearch", "Linkage report & site-level CSVs"], ["LuGraduationCap", "Candidate paper (8 pages)"]];
+    const outs = [["LuChartBar", "Tables I–VII & figures"], ["LuFileText", "Audit logs: DECISIONS, DEVIATIONS, FINDINGS"], ["LuScanSearch", "Linkage report & site-level CSVs"], ["LuGraduationCap", "Final paper (8 pages)"]];
     for (let i = 0; i < 4; i++) {
       const y = 2.1 + i * 1.12;
       card(s, 9.55, y, 3.18, 0.98, COL.surface, "output");
@@ -431,7 +431,7 @@ const chartText = { catAxisLabelColor: HEX.cream, valAxisLabelColor: HEX.muted, 
     card(s, 7.6, 4.4, 5.13, 1.15, COL.raised, "privacy card", { noShadow: true });
     t(s, [{ text: "11 sites", options: { bold: true, color: COL.coral } }, { text: " hide accounts at password login but reveal them at passkey login: adding passkeys weakened privacy.", options: { color: COL.cream } }], { x: 7.8, y: 4.45, w: 4.8, h: 1.05, fontSize: 14, valign: "middle" });
     t(s, [{ text: "Mechanism: ", options: { bold: true, color: COL.gold } }, { text: "for an unknown username the site answers differently, e.g. an empty allowCredentials list, and an attacker can observe that. No existing factor captures it.", options: { color: COL.muted } }], { x: 7.6, y: 5.7, w: 5.13, h: 1.1, fontSize: 13.5 });
-    s.addNotes("[~55 s] Now the new part of the candidate paper. The 28 factors only describe what a user sees. Jannett et al. measured what each site sends at the protocol level, and 87 of our sites are in their data. The strongest finding: sites split evenly between username-first and usernameless passkey login. Of the 40 username-first sites, 39 reveal whether an account exists; none of the other 47 do. It is mechanical: an unknown username gets a different response. On 11 sites the password login hides this but the passkey login leaks it. We deliberately report counts and do not name the sites.");
+    s.addNotes("[~55 s] Now the new part of the final paper. The 28 factors only describe what a user sees. Jannett et al. measured what each site sends at the protocol level, and 87 of our sites are in their data. The strongest finding: sites split evenly between username-first and usernameless passkey login. Of the 40 username-first sites, 39 reveal whether an account exists; none of the other 47 do. It is mechanical: an unknown username gets a different response. On 11 sites the password login hides this but the passkey login leaks it. We deliberately report counts and do not name the sites.");
   }
 
   // ================= 14. UV + SERVER =================
