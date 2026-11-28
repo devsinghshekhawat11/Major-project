@@ -1,0 +1,52 @@
+check,tested,vulnerable,rate
+Context|Nonsense|reg,64,4,0.062
+Context|Swap|reg,64,6,0.094
+Challenge|Bit Flip|reg,64,0,0.0
+Challenge|Reuse|reg,64,7,0.109
+Challenge|Session Binding|reg,64,5,0.078
+Origin|Cross Site|reg,64,5,0.078
+Origin|Downscoping|reg,64,15,0.234
+Origin|Upscoping|reg,55,19,0.345
+Cross Origin|-|reg,63,62,0.984
+Top Origin|Cross Site|reg,63,59,0.937
+Top Origin|Downscoping|reg,63,60,0.952
+Top Origin|Upscoping|reg,55,52,0.945
+RP ID Hash|Cross Site|reg,63,3,0.048
+RP ID Hash|Downscoping|reg,64,3,0.047
+RP ID Hash|Upscoping|reg,34,3,0.088
+User Present|-|reg,64,14,0.219
+User Verified|-|reg,31,4,0.129
+Backup State|-|reg,64,37,0.578
+Credential ID Length|-|reg,61,35,0.574
+Credential ID Unused|ID+Pubkey Swap|reg,63,7,0.111
+Credential ID Unused|ID Swap|reg,62,6,0.097
+Credential ID Unused|Pubkey Swap|reg,64,0,0.0
+Allow Credentials|-|reg,29,3,0.103
+Non-Discoverable Identification|-|reg,29,20,0.69
+Discoverable Identification|-|reg,53,19,0.358
+Context|Nonsense.1|auth,64,3,0.047
+Context|Swap|auth,63,4,0.063
+Challenge|Bit Flip.1|auth,63,0,0.0
+Challenge|Reuse|auth,63,3,0.048
+Challenge|Session Binding|auth,63,8,0.127
+Origin|Cross Site.1|auth,64,3,0.047
+Origin|Downscoping|auth,64,14,0.219
+Origin|Upscoping|auth,55,14,0.255
+Cross Origin|-.1|auth,64,54,0.844
+Top Origin|Cross Site.1|auth,64,60,0.938
+Top Origin|Downscoping|auth,64,60,0.938
+Top Origin|Upscoping|auth,58,54,0.931
+RP ID Hash|Cross Site.1|auth,64,2,0.031
+RP ID Hash|Downscoping|auth,64,2,0.031
+RP ID Hash|Upscoping|auth,37,2,0.054
+User Present|-.1|auth,64,11,0.172
+User Verified|-.1|auth,29,4,0.138
+Backup State|-.1|auth,64,38,0.594
+Backup Eligible|Swap to Off|auth,63,36,0.571
+Backup Eligible|Swap to On|auth,50,35,0.7
+Signature|-|auth,64,2,0.031
+Signature Counter|-|auth,64,38,0.594
+Signature Counter|Registration CSRF|auth,0,0,
+Signature Counter|Login CSRF|auth,0,0,
+Signature Counter|Delete CSRF|auth,0,0,
+Signature Counter|False Delete|auth,73,0,0.0

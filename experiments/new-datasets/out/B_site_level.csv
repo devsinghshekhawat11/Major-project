@@ -1,0 +1,88 @@
+Websites,F13,rub_reauth,Accounts|Confirm,F18,rub_cond,F12,rub_multi
+Adobe,2,True,[Password],3,True,3,True
+Air New Zealand,3,False,-,3,True,3,True
+Amazon,1,True,[Email],1,False,3,True
+Arbeitsagentur,1,False,-,3,True,3,True
+Australia  Government,2,True,Email,1,False,3,True
+Authgear,1,False,-,1,False,3,True
+Authsignal,3,True,[Email],3,True,3,True
+Best Buy,1,False,--,3,True,3,True
+Bitwarden,3,True,Password,1,False,3,True
+BMW,3,True,Password,1,False,3,True
+Canva,3,True,Email,1,False,3,True
+Cloze,3,False,-,3,True,3,True
+ComputerBase,1,False,-,1,False,3,True
+Corbado,1,False,-,3,True,3,True
+Crowdin,1,False,--,1,False,3,True
+Customer PIng,1,False,-,1,True,3,True
+DEXT,3,True,Password,1,False,3,True
+Dinero,3,False,-,1,False,3,True
+Discord,3,True,[Password],3,True,3,True
+Discourse,3,False,--,3,True,3,True
+Documenso,1,False,-,1,False,3,True
+Docusign,2,False,--,1,False,1,True
+Ebay,1,False,-,1,True,3,True
+Esl Gaming,1,False,--,3,True,3,True
+Fastmail,1,False,--,3,True,3,True
+Finom,3,True,[Email],1,False,3,True
+FormX,1,False,-,1,False,3,True
+Forward Email,1,False,--,1,False,3,True
+FusionAuth,1,False,--,1,False,3,True
+Github,1,False,-,3,True,3,True
+Glauca Digital,1,False,-,3,True,3,True
+Google,1,True,[Password],3,True,3,True
+Hancock,1,False,-,3,True,3,True
+Hanko.io,1,False,-,3,True,3,True
+Hard Wax,1,True,Email + Password,1,False,3,True
+Hatena,1,True,[Password],3,True,3,True
+hCaptcha,1,False,--,3,True,3,True
+Heexy,1,False,-,1,False,3,True
+High Mobility,1,False,-,1,False,3,True
+Horizon,1,False,-,1,False,3,True
+Hyatt,1,False,-,3,True,3,True
+Kayak,1,False,--,3,True,3,True
+Klemn,1,False,-,1,True,3,True
+Larksuite,3,True,[Password] || [Email],1,False,3,True
+LGTM,1,False,-,1,False,1,False
+Linear,1,False,--,1,False,3,True
+Link,1,True,[Email],1,False,3,True
+LinkedIn,3,True,Password + [Email],3,True,3,True
+Lnk,1,False,-,3,True,3,True
+Locker,1,False,-,1,False,3,True
+Luno,1,False,--,3,True,3,True
+Marketcircle,1,False,-,3,True,3,True
+Marshmallow,1,False,--,3,True,3,True
+Microsoft,1,False,-,1,True,3,True
+Migros,1,False,--,3,True,3,True
+Minter,1,True,Other,3,True,3,True
+Money Forward,1,False,--,3,True,3,True
+Moneybird,3,True,Password + Rate Limiting,3,True,3,True
+Nintendo,3,True,[Password],3,True,3,True
+Notion,1,True,Captcha,1,False,3,True
+Nulab,1,False,--,3,True,3,True
+Nvidia,1,False,-,1,False,3,True
+OneLog,1,False,-,1,False,1,False
+Papermark,1,False,-,1,False,3,True
+Passage,1,False,-,1,False,3,True
+PayPal,1,True,SMS,3,True,3,False
+Pixiv,3,True,Captcha,3,True,3,True
+Roblox,3,True,Email || Password || Passkey + [Captcha],3,True,3,True
+Shopify,3,True,Password || Passkey,1,False,3,True
+Spaceship,1,False,--,3,True,3,True
+Square Up,1,True,Rate Limiting,1,False,3,True
+Stall-Frei,1,True,Rate-limiting beim Login,1,False,3,True
+Stripe,3,True,Password + [Email || Passkey],1,False,3,True
+Sumup,3,True,Email,3,True,3,True
+Synology,3,False,-,3,True,3,True
+Target,1,True,[Email] + Rate Limiting,3,False,3,True
+Techbookfest,1,False,-,3,True,3,True
+Trimble,3,False,--,1,False,3,True
+Turnkey,3,False,-,1,False,3,True
+Uber,1,False,-,3,True,3,True
+Vercel,1,True,Rate Limiting,1,False,3,True
+Visma,3,True,Password,1,False,3,True
+Webull,3,True,Password + Captcha + SMS,1,False,3,True
+XenForo,1,False,--,1,False,3,True
+Yahoo,1,False,-,1,False,3,True
+Zitadel,1,True,Email,1,False,3,True
+Zoho,1,False,-,1,False,3,True

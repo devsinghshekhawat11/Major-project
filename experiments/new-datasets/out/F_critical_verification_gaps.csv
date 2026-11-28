@@ -1,0 +1,9 @@
+gap,sites_tested,sites_vulnerable,rate,sites
+challenge reuse/session binding,64,15,0.234,"Authgear, Best Buy, Corbado, Customer PIng, Ebay, FormX, Google, hCaptcha, Hyatt, Migros, Nvidia, Papermark, Target, Trimble, Uber"
+origin not checked,64,5,0.078,"Authgear, Docusign, Ebay, FormX, Yahoo"
+RP ID hash not checked,64,4,0.062,"Authgear, Ebay, FormX, Yahoo"
+clientData.type not checked,64,7,0.109,"Authgear, Crowdin, Ebay, FormX, Stall-Frei, Trimble, Yahoo"
+user presence not checked,64,18,0.281,"Amazon, Arbeitsagentur, Authgear, DEXT, Dinero, Ebay, FormX, Github, Google, Marshmallow, Migros, Money Forward, Square Up, Stripe, Target, Visma, Yahoo, Zoho"
+user verification not checked (when required),35,6,0.171,"Arbeitsagentur, DEXT, Docusign, Ebay, Fastmail, Migros"
+signature not checked,64,2,0.031,"Pixiv, Stall-Frei"
+credential ID reuse (overwrite),63,7,0.111,"ComputerBase, Docusign, Fastmail, Forward Email, Kayak, Linear, Marshmallow"

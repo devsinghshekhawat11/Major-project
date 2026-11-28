@@ -1,0 +1,5 @@
+factor,concept,n,raw_agreement,kappa,paper_yes,rub_yes,both_yes,paper_only,rub_only
+F13,Re-authentication before adding a passkey,87,0.759,0.472,28,33,20,8,13
+F18,Autofill / conditional mediation,87,0.943,0.885,40,43,39,1,4
+F12,More than one passkey per account,87,0.977,0.655,84,84,83,1,1
+F09,Roaming authenticators blocked (inverted),87,0.862,0.607,74,62,62,12,0

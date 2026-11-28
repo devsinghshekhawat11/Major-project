@@ -1,0 +1,88 @@
+Websites,cluster,critical_gap,tested,enum_passkey,enum_password,uv_create,uv_get,attach
+Adobe,Standard,False,True,True,True,preferred,preferred,(absent)
+Air New Zealand,Standard,False,True,True,True,preferred,preferred,(absent)
+Amazon,Standard,True,True,True,True,preferred,preferred,(absent)
+Arbeitsagentur,Standard,True,True,False,False,required,(absent),(absent)
+Australia  Government,Standard,False,False,False,False,required,required,(absent)
+Authgear,Standard,True,True,True,True,preferred,preferred,(absent)
+Authsignal,Standard,False,False,False,False,required,required,(absent)
+Best Buy,Selective,True,True,False,False,required,required,platform
+Bitwarden,Standard,False,True,False,False,required,required,(absent)
+BMW,Standard,False,True,True,False,preferred,(absent),(absent)
+Canva,Standard,False,True,True,True,required,required,(absent)
+Cloze,Standard,False,True,True,True,preferred,required,(absent)
+ComputerBase,Standard,True,True,False,False,discouraged,discouraged,(absent)
+Corbado,Standard,True,True,True,True,required,preferred,(absent)
+Crowdin,Standard,True,True,False,False,required,required,(absent)
+Customer PIng,Standard,True,True,True,True,preferred,preferred,(absent)
+DEXT,Standard,True,True,False,False,required,required,(absent)
+Dinero,Standard,True,True,False,False,required,required,platform
+Discord,Standard,False,True,False,False,preferred,,(absent)
+Discourse,Standard,False,True,False,False,required,required,(absent)
+Documenso,Standard,False,True,False,False,preferred,preferred,(absent)
+Docusign,Standard,True,True,True,False,required,required,platform
+Ebay,Standard,True,True,True,True,required,required,(absent)
+Esl Gaming,Standard,False,True,False,False,(absent),(absent),platform
+Fastmail,Standard,True,True,True,False,preferred,required,platform
+Finom,Standard,False,False,True,False,required,required,(absent)
+FormX,Standard,True,True,True,True,preferred,preferred,(absent)
+Forward Email,Standard,True,True,False,False,preferred,(absent),(absent)
+FusionAuth,Standard,False,False,False,False,preferred,required,(absent)
+Github,Standard,True,True,False,False,required,required,(absent)
+Glauca Digital,Standard,False,True,False,False,required,required,(absent)
+Google,Standard,True,True,True,True,preferred,preferred,platform
+Hancock,Standard,False,True,False,False,required,required,(absent)
+Hanko.io,Standard,False,True,True,True,required,preferred,(absent)
+Hard Wax,Standard,False,False,True,True,preferred,preferred,(absent)
+Hatena,Standard,False,True,False,False,preferred,preferred,(absent)
+hCaptcha,Standard,True,True,False,False,preferred,required,platform
+Heexy,Standard,False,True,False,False,preferred,preferred,cross-platform
+High Mobility,Standard,False,True,False,False,preferred,preferred,(absent)
+Horizon,Standard,False,True,True,True,preferred,preferred,(absent)
+Hyatt,Standard,True,True,False,False,(absent),(absent),platform
+Kayak,Standard,True,True,True,True,(absent),preferred,(absent)
+Klemn,Standard,False,True,False,False,preferred,preferred,(absent)
+Larksuite,Standard,False,False,True,False,required,required,(absent)
+LGTM,Experimental,False,False,True,False,(absent),(absent),(absent)
+Linear,Standard,True,True,False,False,preferred,preferred,(absent)
+Link,Selective,False,False,True,True,required,required,platform
+LinkedIn,Standard,False,False,False,False,preferred,preferred,(absent)
+Lnk,Selective,False,True,False,False,required,required,platform
+Locker,Standard,False,True,True,True,required,preferred,(absent)
+Luno,Standard,False,False,False,False,(absent),(absent),(absent)
+Marketcircle,Selective,False,True,True,False,(absent),preferred,platform
+Marshmallow,Selective,True,True,False,False,required,required,platform
+Microsoft,Standard,False,False,True,True,required,required,(absent)
+Migros,Standard,True,True,False,False,required,(absent),(absent)
+Minter,Standard,False,False,False,False,(absent),preferred,(absent)
+Money Forward,Selective,True,True,True,False,required,required,platform
+Moneybird,Standard,False,False,False,False,required,required,platform
+Nintendo,Selective,False,True,False,False,required,required,platform
+Notion,Standard,False,True,False,False,preferred,discouraged,(absent)
+Nulab,Standard,False,True,False,False,required,required,cross-platform
+Nvidia,Standard,True,True,False,False,required,required,(absent)
+OneLog,Selective,False,False,True,True,required,required,platform
+Papermark,Standard,True,True,False,False,required,required,(absent)
+Passage,Standard,False,True,True,True,preferred,preferred,platform
+PayPal,Selective,False,False,True,False,required,required,platform
+Pixiv,Selective,True,True,False,False,required,required,platform
+Roblox,Standard,False,True,False,False,preferred,preferred,(absent)
+Shopify,Standard,False,False,True,True,preferred,preferred,(absent)
+Spaceship,Standard,False,False,False,False,required,required,(absent)
+Square Up,Standard,True,True,False,False,required,required,(absent)
+Stall-Frei,Standard,True,True,True,True,(absent),discouraged,(absent)
+Stripe,Standard,True,True,True,False,required,required,(absent)
+Sumup,Selective,False,False,False,False,required,required,platform
+Synology,Standard,False,False,True,True,preferred,preferred,(absent)
+Target,Selective,True,True,True,True,required,required,platform
+Techbookfest,Standard,False,True,False,False,preferred,preferred,(absent)
+Trimble,Standard,True,True,True,True,required,required,(absent)
+Turnkey,Standard,False,False,False,False,discouraged,discouraged,platform
+Uber,Standard,True,True,False,False,required,,(absent)
+Vercel,Standard,False,False,False,False,preferred,preferred,(absent)
+Visma,Standard,True,True,True,False,required,required,platform
+Webull,Selective,False,False,False,False,required,(absent),platform
+XenForo,Standard,False,True,False,False,discouraged,discouraged,(absent)
+Yahoo,Standard,True,True,True,True,preferred,preferred,platform
+Zitadel,Standard,False,False,True,True,required,required,(absent)
+Zoho,Standard,True,True,True,True,required,(absent),(absent)

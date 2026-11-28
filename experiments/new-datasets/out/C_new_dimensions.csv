@@ -1,0 +1,14 @@
+dimension,n,distribution,agreement,entropy,most_related_factor,cramers_v
+uv_get,85,required=41; preferred=29; (absent)=10; discouraged=5,0.359,1.035,F27,0.399
+residentKey,87,required=48; preferred=25; (absent)=8; discouraged=6,0.393,0.992,F25,0.361
+uv_create,87,required=45; preferred=31; (absent)=8; discouraged=3,0.397,0.951,F17,0.526
+login_nondiscoverable,87,yes=40; no=40; 2FA-only=7,0.423,0.835,F07,0.686
+enum_passkey_login,87,False=48; True=39,0.5,0.626,F07,0.304
+n_algs_le2,87,False=55; True=32,0.53,0.599,F07,0.304
+excludeCreds_listed,87,True=56; False=31,0.536,0.593,F27,0.288
+attestation,87,none=57; direct/indirect=30,0.543,0.586,F04,0.334
+enum_password_login,87,False=59; True=28,0.558,0.572,F06,0.424
+any_server_check_missing,87,True=64; False=23,0.607,0.526,F26,0.301
+login_discoverable,87,True=67; False=20,0.642,0.491,F18,0.504
+signals_api,87,False=82; True=5,0.89,0.2,F16,0.343
+rs256_offered,87,True=82; False=5,0.89,0.2,F05,0.323

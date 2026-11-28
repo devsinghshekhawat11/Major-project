@@ -1,0 +1,88 @@
+uv_create,uv_get,residentKey,attestation,excludeCreds_listed,login_discoverable,login_nondiscoverable,signals_api,n_algs_le2,rs256_offered,enum_passkey_login,enum_password_login,any_server_check_missing,n_server_checks_missing,Websites,paper_cluster
+preferred,preferred,preferred,direct/indirect,True,True,yes,False,False,True,True,True,True,13,Adobe,Standard
+preferred,preferred,required,none,True,True,yes,True,False,True,True,True,True,12,Air New Zealand,Standard
+preferred,preferred,required,direct/indirect,True,False,yes,False,True,False,True,True,True,19,Amazon,Standard
+required,(absent),required,direct/indirect,False,True,no,False,False,True,False,False,True,14,Arbeitsagentur,Standard
+required,required,required,direct/indirect,True,True,no,False,True,True,False,False,False,0,Australia  Government,Standard
+preferred,preferred,preferred,direct/indirect,False,True,yes,False,True,True,True,True,True,25,Authgear,Standard
+required,required,required,none,True,True,no,True,False,True,False,False,False,0,Authsignal,Standard
+required,required,required,none,True,True,no,False,True,True,False,False,True,13,Best Buy,Selective
+required,required,required,none,False,True,no,False,False,True,False,False,True,12,Bitwarden,Standard
+preferred,(absent),(absent),direct/indirect,False,False,yes,False,True,True,True,False,True,14,BMW,Standard
+required,required,preferred,none,True,False,yes,False,True,True,True,True,True,5,Canva,Standard
+preferred,required,required,none,True,True,yes,False,True,True,True,True,True,11,Cloze,Standard
+discouraged,discouraged,preferred,none,False,True,no,False,False,True,False,False,True,17,ComputerBase,Standard
+required,preferred,required,direct/indirect,False,True,yes,False,True,True,True,True,True,13,Corbado,Standard
+required,required,preferred,none,True,True,2FA-only,False,False,True,False,False,True,8,Crowdin,Standard
+preferred,preferred,required,direct/indirect,False,True,yes,False,False,True,True,True,True,13,Customer PIng,Standard
+required,required,required,none,False,True,no,False,False,True,False,False,True,17,DEXT,Standard
+required,required,required,direct/indirect,True,True,no,False,False,True,False,False,True,16,Dinero,Standard
+preferred,,discouraged,none,False,True,2FA-only,False,True,True,False,False,True,7,Discord,Standard
+required,required,required,none,True,True,no,False,False,True,False,False,True,14,Discourse,Standard
+preferred,preferred,preferred,none,True,True,no,False,False,True,False,False,True,10,Documenso,Standard
+required,required,required,direct/indirect,True,False,yes,False,True,True,True,False,True,21,Docusign,Standard
+required,required,discouraged,direct/indirect,False,False,yes,False,False,True,True,True,True,36,Ebay,Standard
+(absent),(absent),required,none,True,True,no,False,True,True,False,False,True,13,Esl Gaming,Standard
+preferred,required,preferred,none,True,True,yes,False,True,True,True,False,True,17,Fastmail,Standard
+required,required,discouraged,direct/indirect,True,False,yes,False,False,True,True,False,False,0,Finom,Standard
+preferred,preferred,preferred,direct/indirect,True,True,yes,False,True,True,True,True,True,25,FormX,Standard
+preferred,(absent),preferred,none,False,True,no,False,True,True,False,False,True,14,Forward Email,Standard
+preferred,required,(absent),none,True,False,2FA-only,False,False,True,False,False,False,0,FusionAuth,Standard
+required,required,required,none,True,True,no,False,True,True,False,False,True,12,Github,Standard
+required,required,required,none,True,True,no,False,False,False,False,False,True,11,Glauca Digital,Standard
+preferred,preferred,preferred,direct/indirect,True,True,yes,False,True,True,True,True,True,18,Google,Standard
+required,required,required,direct/indirect,True,True,no,False,False,True,False,False,True,8,Hancock,Standard
+required,preferred,required,direct/indirect,True,True,yes,False,False,True,True,True,True,13,Hanko.io,Standard
+preferred,preferred,preferred,direct/indirect,False,False,yes,False,True,True,True,True,False,0,Hard Wax,Standard
+preferred,preferred,preferred,none,True,True,no,False,False,True,False,False,True,12,Hatena,Standard
+preferred,required,required,direct/indirect,True,True,yes,False,False,True,False,False,True,11,hCaptcha,Standard
+preferred,preferred,preferred,none,True,True,no,False,False,True,False,False,True,11,Heexy,Standard
+preferred,preferred,preferred,direct/indirect,True,True,no,False,False,True,False,False,True,10,High Mobility,Standard
+preferred,preferred,discouraged,none,False,False,yes,False,False,True,True,True,True,12,Horizon,Standard
+(absent),(absent),preferred,none,False,True,no,False,False,True,False,False,True,15,Hyatt,Standard
+(absent),preferred,required,none,True,True,yes,False,True,True,True,True,True,13,Kayak,Standard
+preferred,preferred,required,none,True,True,no,False,False,True,False,False,True,12,Klemn,Standard
+required,required,preferred,none,True,False,yes,False,False,True,True,False,False,0,Larksuite,Standard
+(absent),(absent),(absent),none,False,False,yes,False,False,True,True,False,False,0,LGTM,Experimental
+preferred,preferred,required,none,True,True,no,False,False,True,False,False,True,11,Linear,Standard
+required,required,required,none,True,False,yes,False,True,True,True,True,False,0,Link,Selective
+preferred,preferred,required,none,False,True,no,False,True,True,False,False,False,0,LinkedIn,Standard
+required,required,required,none,True,True,no,False,True,True,False,False,True,12,Lnk,Selective
+required,preferred,preferred,none,False,False,yes,False,True,True,True,True,True,12,Locker,Standard
+(absent),(absent),(absent),none,False,True,no,False,False,True,False,False,False,0,Luno,Standard
+(absent),preferred,(absent),none,False,True,yes,False,False,True,True,False,True,12,Marketcircle,Selective
+required,required,required,none,True,True,no,False,False,True,False,False,True,18,Marshmallow,Selective
+required,required,required,direct/indirect,True,True,yes,False,True,True,True,True,False,0,Microsoft,Standard
+required,(absent),required,direct/indirect,False,True,no,False,False,True,False,False,True,12,Migros,Standard
+(absent),preferred,(absent),none,True,True,no,False,False,True,False,False,False,0,Minter,Standard
+required,required,required,none,True,True,yes,True,False,True,True,False,True,17,Money Forward,Selective
+required,required,required,none,True,True,2FA-only,False,False,True,False,False,False,0,Moneybird,Standard
+required,required,required,none,True,True,no,False,False,False,False,False,True,11,Nintendo,Selective
+preferred,discouraged,preferred,none,False,True,no,False,False,True,False,False,True,11,Notion,Standard
+required,required,preferred,none,True,True,no,False,False,True,False,False,True,9,Nulab,Standard
+required,required,required,none,True,True,no,False,True,False,False,False,True,13,Nvidia,Standard
+required,required,required,none,False,False,yes,False,True,True,True,True,False,0,OneLog,Selective
+required,required,required,direct/indirect,False,True,no,False,False,True,False,False,True,14,Papermark,Standard
+preferred,preferred,preferred,direct/indirect,False,False,yes,False,False,True,True,True,True,14,Passage,Standard
+required,required,preferred,direct/indirect,True,True,yes,False,True,True,True,False,False,0,PayPal,Selective
+required,required,required,none,True,True,no,True,False,True,False,False,True,3,Pixiv,Selective
+preferred,preferred,required,direct/indirect,True,True,no,False,False,True,False,False,True,15,Roblox,Standard
+preferred,preferred,required,none,False,True,yes,False,False,True,True,True,False,0,Shopify,Standard
+required,required,required,direct/indirect,True,True,no,False,False,True,False,False,False,0,Spaceship,Standard
+required,required,required,none,True,True,no,False,False,True,False,False,True,13,Square Up,Standard
+(absent),discouraged,(absent),none,False,False,yes,False,False,True,True,True,True,11,Stall-Frei,Standard
+required,required,required,none,False,True,yes,False,False,True,True,False,True,16,Stripe,Standard
+required,required,required,none,True,True,no,True,False,True,False,False,False,0,Sumup,Selective
+preferred,preferred,preferred,none,False,True,yes,False,False,True,True,True,False,0,Synology,Standard
+required,required,required,none,True,True,yes,False,False,True,True,True,True,16,Target,Selective
+preferred,preferred,preferred,none,True,True,no,False,False,True,False,False,True,9,Techbookfest,Standard
+required,required,required,none,False,True,yes,False,True,True,True,True,True,12,Trimble,Standard
+discouraged,discouraged,discouraged,direct/indirect,True,False,2FA-only,False,True,True,False,False,False,0,Turnkey,Standard
+required,,preferred,none,True,True,2FA-only,False,False,True,False,False,True,19,Uber,Standard
+preferred,preferred,required,none,True,True,no,False,True,True,False,False,False,0,Vercel,Standard
+required,required,required,direct/indirect,True,True,yes,False,False,True,True,False,True,16,Visma,Standard
+required,(absent),required,none,False,True,no,False,True,True,False,False,False,0,Webull,Selective
+discouraged,discouraged,preferred,none,False,True,2FA-only,False,False,True,False,False,True,16,XenForo,Standard
+preferred,preferred,discouraged,direct/indirect,True,False,yes,False,True,False,True,True,True,29,Yahoo,Standard
+required,required,(absent),none,True,False,yes,False,False,True,True,True,False,0,Zitadel,Standard
+required,(absent),required,direct/indirect,True,False,yes,False,True,True,True,True,True,17,Zoho,Standard
