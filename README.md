@@ -10,7 +10,7 @@ The project reproduces, corrects and explains Ramat et al., *"Passkeys in the Wi
 |---|---|
 | **Paper** (8 pages, PDF) | [`paper/PAPER.pdf`](paper/PAPER.pdf) |
 | Paper source (self-contained HTML, rendered to PDF with Chromium) | [`paper/source/PAPER.html`](paper/source/PAPER.html) |
-| **Endsem slide deck** (16 main slides + 4 backup, with speaker notes and timings) | [`slides/SLIDE DECK.pptx`](slides/SLIDE%20DECK.pptx) |
+| **Endsem slide deck** (title + 16 main slides + 4 backup, with speaker notes and timings) | [`slides/SLIDE DECK.pptx`](slides/SLIDE%20DECK.pptx) |
 | Deck generator (pptxgenjs) and its images | [`slides/src/`](slides/src/) |
 | New-dataset linkage experiment (report, scripts, outputs) | [`experiments/new-datasets/`](experiments/new-datasets/) |
 | Survey of extra datasets considered | [`datasets/EXTRA_DATASETS.md`](datasets/EXTRA_DATASETS.md) |
